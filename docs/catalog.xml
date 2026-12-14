@@ -3,7 +3,7 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:uuid:daily-brief-catalog</id>
   <title>Daily Brief Library</title>
-  <updated>2026-12-12T12:04:28Z</updated>
+  <updated>2026-12-14T10:24:40Z</updated>
   <author>
     <name>Daily Brief Bot</name>
   </author>
@@ -13,6 +13,15 @@
   <link rel="start"
         href="https://butterpawn.github.io/daily-news-brief/catalog.xml"
         type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Daily Brief — 14 Dec 2026</title>
+    <id>urn:uuid:daily-brief-2026-12-14</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <content type="text">Daily news brief for 14 Dec 2026.</content>
+    <link rel="http://opds-spec.org/acquisition"
+          href="https://butterpawn.github.io/daily-news-brief/briefs/Daily-Brief-2026-12-14.epub"
+          type="application/epub+zip"/>
+  </entry>
   <entry>
     <title>Daily Brief — 12 Dec 2026</title>
     <id>urn:uuid:daily-brief-2026-12-12</id>
@@ -56,24 +65,6 @@
     <content type="text">Daily news brief for 8 Dec 2026.</content>
     <link rel="http://opds-spec.org/acquisition"
           href="https://butterpawn.github.io/daily-news-brief/briefs/Daily-Brief-2026-12-08.epub"
-          type="application/epub+zip"/>
-  </entry>
-  <entry>
-    <title>Daily Brief — 7 Dec 2026</title>
-    <id>urn:uuid:daily-brief-2026-12-07</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <content type="text">Daily news brief for 7 Dec 2026.</content>
-    <link rel="http://opds-spec.org/acquisition"
-          href="https://butterpawn.github.io/daily-news-brief/briefs/Daily-Brief-2026-12-07.epub"
-          type="application/epub+zip"/>
-  </entry>
-  <entry>
-    <title>Daily Brief — 6 Dec 2026</title>
-    <id>urn:uuid:daily-brief-2026-12-06</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <content type="text">Daily news brief for 6 Dec 2026.</content>
-    <link rel="http://opds-spec.org/acquisition"
-          href="https://butterpawn.github.io/daily-news-brief/briefs/Daily-Brief-2026-12-06.epub"
           type="application/epub+zip"/>
   </entry>
 </feed>
